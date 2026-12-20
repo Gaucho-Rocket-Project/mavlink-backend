@@ -1,0 +1,52 @@
+[package]
+name = "mavlink-transport"
+version.workspace = true
+edition.workspace = true
+description = "A transport-independent MAVLink communication library"
+
+[dependencies]
+mavlink.workspace = true
+serialport = "4"
+
+[dev-dependencies]
+mavlink-gse = { path = "../mavlink-gse" }
+
+[[example]]
+name = "sender"
+path = "../../examples/sender.rs"
+
+[[example]]
+name = "receiver"
+path = "../../examples/receiver.rs"
+
+[[example]]
+name = "heartbeat"
+path = "../../examples/heartbeat.rs"
+
+[[example]]
+name = "custom_decode"
+path = "../../examples/custom_decode.rs"
+
+[[example]]
+name = "serial_ports"
+path = "../../examples/serial_ports.rs"
+
+[[example]]
+name = "serial_loopback"
+path = "../../examples/serial_loopback.rs"
+
+[[example]]
+name = "serial_transport_loopback"
+path = "../../examples/serial_transport_loopback.rs"
+
+[[example]]
+name = "serial_binary_link"
+path = "../../examples/serial_binary_link.rs"
+
+[[example]]
+name = "serial_transport_link"
+path = "../../examples/serial_transport_link.rs"
+
+[[example]]
+name = "serial_heartbeat_link"
+path = "../../examples/serial_heartbeat_link.rs"

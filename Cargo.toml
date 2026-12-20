@@ -1,0 +1,28 @@
+[workspace]
+members = [
+    "crates/mavlink-transport",
+    "crates/mavlink-gse",
+]
+
+default-members = ["crates/mavlink-transport"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+mavlink = { version = "=0.21.0", default-features = false, features = [
+    "std",
+    "dialect-common",
+] }
+
+mavlink-core = { version = "=0.21.0", default-features = false, features = [
+    "std",
+] }
+
+mavlink-bindgen = "=0.21.0"
+
+bitflags = "2"
+num-derive = "0.4"
+num-traits = "0.2"

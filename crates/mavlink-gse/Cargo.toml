@@ -1,0 +1,29 @@
+[package]
+name = "mavlink-gse"
+version.workspace = true
+edition.workspace = true
+description = "Generated MAVLink GSE dialect definitions"
+
+[dependencies]
+mavlink-core.workspace = true
+
+bitflags.workspace = true
+num-derive.workspace = true
+num-traits.workspace = true
+
+[build-dependencies]
+mavlink-bindgen.workspace = true
+
+[features]
+default = ["std", "dialect-gse"]
+
+std = []
+
+dialect-gse = []
+dialect-common = []
+dialect-standard = []
+dialect-minimal = []
+
+serde = []
+arbitrary = []
+ts-rs = []
